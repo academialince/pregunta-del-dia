@@ -1,5 +1,5 @@
 {
- "turno": 364,
+ "turno": 367,
  "publicadas": {
   "conocimientos": [
    "Carta Social Europea (revisada). Derecho a la formación profesional. Las Partes se comprometen a arbitrar medios que permitan el acceso a la enseñanza técnica superior y a la enseñanza universitaria:",
@@ -13,6 +13,7 @@
    "Cuando no pueden aplicarse los criterios de especialidad, subsidiariedad ni consunción, el concurso de normas se resuelve:",
    "Cuando un día sea hábil en el municipio en que reside el interesado e inhábil en la sede del órgano administrativo:",
    "Código Civil. De la paternidad y filiación. Si los progenitores contraen matrimonio con posterioridad al nacimiento del hijo, ¿desde cuándo adquiere la filiación el carácter de matrimonial?",
+   "Código Civil. De la separación. Existiendo hijos menores no emancipados, ¿cuándo puede uno solo de los cónyuges interponer la demanda de separación sin que hayan transcurrido tres meses desde la celebración del matrimonio?",
    "Código Civil. De las medidas de apoyo a las personas con discapacidad. Al cesar en sus funciones, el curador deberá rendir ante la autoridad judicial la cuenta general justificada de su administración en el plazo de…:",
    "Código Civil. De las medidas de apoyo a las personas con discapacidad. La partición de herencia realizada por el curador representativo…:",
    "Código Civil. De las medidas de apoyo a las personas con discapacidad. ¿Qué medida formal de apoyo se aplicará a quienes precisen el apoyo de modo continuado?",
@@ -54,6 +55,7 @@
    "Ley Orgánica de protección de la seguridad ciudadana. Graduación de las sanciones. La multa por la comisión de infracciones leves:",
    "Ley Orgánica de protección de la seguridad ciudadana. Medidas de carácter provisional. Los gastos ocasionados por la adopción de las medidas provisionales correrán a cargo de:",
    "Ley Orgánica de protección de la seguridad ciudadana. Prescripción. Una infracción leve prescribe a los seis meses. ¿Cuándo prescribe la sanción impuesta por ella?",
+   "Ley Orgánica de protección de la seguridad ciudadana. Órganos competentes. El Secretario de Estado de Seguridad es competente para imponer multas por infracciones muy graves comprendidas entre:",
    "Ley Orgánica de represión del contrabando. Graduación de las sanciones. ¿Cuál de los siguientes es uno de los criterios de graduación de las sanciones por infracciones administrativas de contrabando?",
    "Ley Orgánica de represión del contrabando. Infracciones administrativas. Una infracción administrativa de contrabando relativa a mercancías de lícito comercio del artículo 2.1 cuyo valor es exactamente de 37.500 euros se clasifica como:",
    "Ley Orgánica de represión del contrabando. Organización funcional. En la investigación, persecución y represión de los delitos de contrabando, el Servicio de Vigilancia Aduanera actuará en coordinación con:",
@@ -273,6 +275,7 @@
    "You haven’t met my wife, _____?",
    "_____ I borrow your pen, please?",
    "_____ a serious decrease in tourism this year.",
+   "_____ annoying us.",
    "_____ he was injured, he finished the race.",
    "_____ the bins out on Tuesdays.",
    "_____ the summer we usually go to the coast.",

@@ -1,5 +1,5 @@
 {
- "turno": 601,
+ "turno": 604,
  "publicadas": {
   "conocimientos": [
    "Carta Social Europea (revisada). Derecho a la formación profesional. Las Partes se comprometen a arbitrar medios que permitan el acceso a la enseñanza técnica superior y a la enseñanza universitaria:",
@@ -142,6 +142,7 @@
    "Ley Orgánica reguladora de la responsabilidad penal de los menores. Suspensión de la ejecución del fallo. La suspensión de la ejecución del fallo se acordará:",
    "Ley Orgánica reguladora de la responsabilidad penal de los menores. ¿Qué medida impide al menor acercarse a la víctima en cualquier lugar donde se encuentre, así como a su domicilio, a su centro docente o a sus lugares de trabajo?",
    "Ley Orgánica reguladora del procedimiento de Habeas Corpus. Antes de dictar resolución en el procedimiento de Habeas Corpus, el Juez admitirá, si las estima pertinentes:",
+   "Ley Orgánica reguladora del procedimiento de Habeas Corpus. Supuesto: un ciudadano lleva detenido cuatro días en dependencias policiales y su pareja de hecho, con la que convive, quiere instar el procedimiento de Habeas Corpus. ¿Está legitimada?",
    "Ley Orgánica sobre derechos y libertades de los extranjeros en España y su integración social. Infracciones graves. Un extranjero abandona España por un puesto fronterizo no habilitado y sin exhibir la documentación prevista. Su conducta es:",
    "Ley Orgánica sobre derechos y libertades de los extranjeros en España y su integración social. Medidas de seguridad. La utilización de medios de contención física personal en los centros de internamiento será previamente autorizada por:",
    "Ley Orgánica sobre derechos y libertades de los extranjeros en España y su integración social. Procedimiento preferente. Si el interesado no efectúa alegaciones ni propone prueba sobre el contenido del acuerdo de iniciación:",
@@ -425,6 +426,7 @@
    "This is _____ best restaurant in town.",
    "This is _____ responsibility, not _____.",
    "This is the hotel _____ we stayed at last summer.",
+   "This letter must _____ today.",
    "This road is _____ than the old one.",
    "This soup _____ delicious. What's in it?",
    "Turn into reported speech: «Where have you been?», my mother asked me.",
@@ -608,7 +610,8 @@
    "Gramática. Señale si la frase o expresión es CORRECTA o INCORRECTA: «Tú dijistes que vendrías a la reunión.»",
    "Gramática. Señale si la frase o expresión es CORRECTA o INCORRECTA: «¿Adónde vas a estas horas?»",
    "Gramática. Señale si la frase o expresión es CORRECTA o INCORRECTA: «¿Cuándo llega el relevo?»",
-   "Gramática. Señale si la frase o expresión es CORRECTA o INCORRECTA: «Él me lo dijo ayer por la tarde.»"
+   "Gramática. Señale si la frase o expresión es CORRECTA o INCORRECTA: «Él me lo dijo ayer por la tarde.»",
+   "Gramática. Señale si la frase o expresión es CORRECTA o INCORRECTA: «Éramos muchos en la sala de audiencias.»"
   ]
  }
 }
